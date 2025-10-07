@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Compose New Post</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header class="hero">
+        <h1>Create a New Post</h1>
+        <a href="/" class="btn">← Back to Home</a>
+    </header>
+
+    <main>
+        <form action="/compose" method="POST" class="compose-form">
+            <input type="text" name="postTitle" placeholder="Post Title" required>
+            <textarea name="postContent" placeholder="Write your post here..." rows="10" required></textarea>
+            <button type="submit">Publish</button>
+        </form>
+    </main>
+</body>
+
+</html>
